@@ -1,0 +1,33 @@
+machine_id,maintenance_date,maintenance_type,downtime_hours,maintenance_status
+M101,2026-11-08,Lubrication,8,Planned
+M101,2026-06-11,Inspection,3,Planned
+M101,2026-01-09,Inspection,2,Planned
+M101,2026-09-05,Inspection,6,Planned
+M102,2026-05-15,Corrective repair,5,Planned
+M102,2026-03-22,Inspection,8,Unplanned
+M102,2026-04-01,Lubrication,5,Planned
+M102,2026-10-29,Corrective repair,5,Unplanned
+M103,2026-02-08,Corrective repair,6,Unplanned
+M103,2026-10-15,Component replacement,3,Unplanned
+M103,2026-06-21,Lubrication,7,Unplanned
+M103,2026-02-28,Component replacement,8,Planned
+M104,2026-04-25,Inspection,3,Unplanned
+M104,2026-11-19,Component replacement,3,Unplanned
+M104,2026-03-05,Inspection,5,Unplanned
+M104,2026-03-14,Inspection,7,Unplanned
+M105,2026-08-17,Lubrication,2,Planned
+M105,2026-06-07,Lubrication,9,Planned
+M105,2026-04-15,Inspection,6,Unplanned
+M105,2026-10-21,Inspection,4,Unplanned
+M106,2026-01-18,Component replacement,2,Planned
+M106,2026-02-09,Corrective repair,7,Unplanned
+M106,2026-08-18,Corrective repair,5,Unplanned
+M106,2026-01-21,Component replacement,7,Unplanned
+M107,2026-05-01,Inspection,7,Planned
+M107,2026-09-16,Component replacement,7,Planned
+M107,2026-02-11,Component replacement,4,Planned
+M107,2026-03-05,Lubrication,8,Unplanned
+M108,2026-04-28,Inspection,1,Planned
+M108,2026-01-06,Component replacement,6,Unplanned
+M108,2026-04-22,Corrective repair,2,Planned
+M108,2026-11-01,Corrective repair,6,Unplanned

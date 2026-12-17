@@ -1,0 +1,11 @@
+part_id,part_name,machine_id,criticality,unit_cost_inr
+P101,Bearing,M101,5,1250
+P102,Motor Belt,M102,3,450
+P103,Hydraulic Filter,M103,5,780
+P104,Temperature Sensor,M104,4,620
+P105,Pump Seal,M105,5,900
+P106,Robot Gripper,M106,4,2100
+P107,Air Filter,M107,4,550
+P108,CNC Tool Insert,M108,5,300
+P109,Lubricant Cartridge,M101,3,250
+P110,Drive Coupling,M105,4,1100

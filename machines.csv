@@ -1,0 +1,9 @@
+machine_id,machine_name,production_line,criticality
+M101,Packaging Machine,Line A,5
+M102,Conveyor System,Line A,3
+M103,Hydraulic Press,Line B,5
+M104,Cooling Unit,Line B,4
+M105,Pump Station,Line C,5
+M106,Assembly Robot,Line C,4
+M107,Compressor,Line D,4
+M108,CNC Machine,Line D,5
